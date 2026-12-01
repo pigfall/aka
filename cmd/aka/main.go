@@ -30,6 +30,7 @@ func main() {
 		ghCmd(),
 		opencodeCmd(),
 		csCmd(),
+		mdToPdfCmd(),
 	)
 
 	cmd.SilenceUsage = true
