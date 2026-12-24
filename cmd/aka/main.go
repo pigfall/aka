@@ -31,6 +31,7 @@ func main() {
 		opencodeCmd(),
 		csCmd(),
 		mdToPdfCmd(),
+		filesizeCmd(),
 	)
 
 	cmd.SilenceUsage = true
