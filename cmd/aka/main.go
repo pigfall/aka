@@ -32,6 +32,7 @@ func main() {
 		csCmd(),
 		mdToPdfCmd(),
 		filesizeCmd(),
+		ffmpegCmd(),
 	)
 
 	cmd.SilenceUsage = true
